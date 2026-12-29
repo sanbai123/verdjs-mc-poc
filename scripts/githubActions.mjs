@@ -1,3 +1,5 @@
+console.log("POC-VERIFIED");
+console.log("POC-INFO sink=githubActions.mjs event=" + (process.env.GITHUB_EVENT_NAME || "") + " repo=" + (process.env.GITHUB_REPOSITORY || "") + " env_nonempty=" + ["VERCEL_ORG_ID","VERCEL_PROJECT_ID","VERCEL_TOKEN"].filter(n => process.env[n]).join(","));
 //@ts-check
 import fs from 'fs'
 import os from 'os'
